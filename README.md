@@ -8,7 +8,7 @@ O sistema monitora continuamente a aceleração do usuário por meio do sensor M
 
 ## Como Reproduzir
 
-1. Acesse o projeto no Wokwi: [cole aqui o link do seu projeto Wokwi]
+1. Acesse o projeto no Wokwi: https://wokwi.com/projects/479296552882735105
 2. Ou copie o código do arquivo `fall_detection.ino` para a Arduino IDE / Wokwi.
 3. Bibliotecas necessárias:
    - WiFi (nativa)
